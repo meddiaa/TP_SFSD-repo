@@ -1,7 +1,6 @@
 #include <stdio.h>
 #include "BIB.h"
-#include "BIB.C"
-
+#include "./BIB.C"
 int main() {
     TÔF F;
     srand(time(NULL));

@@ -24,7 +24,7 @@ typedef struct{
     int nbloc,dep;
 }enreg_index;
 
-enreg_index tableau[MAX_INDEX];
+static enreg_index tableau[MAX_INDEX];
 
 
 typedef struct
